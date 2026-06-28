@@ -1,6 +1,8 @@
 ---
 ---
 
+@charset "utf-8";
+
 /*
  * This file controls what is imported from /_sass
  *
@@ -35,9 +37,5 @@
     "layout/page",
     "layout/archive",
     "layout/sidebar",
-    "layout/json_cv",
-
-    "vendor/font-awesome/fontawesome",
-    "vendor/font-awesome/solid",
-    "vendor/font-awesome/brands"
+    "layout/json_cv"
 ;
