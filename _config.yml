@@ -82,10 +82,8 @@ author:
   youtube          : # Username
   zhihu            : # Username
 
-# Publication Category - The following the list of publication categories and their headings
+# Publication Category - leave unset to show all publications in reverse chronological order.
 publication_category:
-  selected:
-    title: 'Selected Publications'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
