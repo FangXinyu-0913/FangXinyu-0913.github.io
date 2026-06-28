@@ -11,4 +11,3 @@ citation: "X. Li, J. Chen, X. Fang, S. Ding, H. Duan, Q. Liu, and K. Chen. OPT-B
 ---
 
 Scholar-listed publication.
-

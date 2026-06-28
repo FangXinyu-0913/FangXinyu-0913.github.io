@@ -11,4 +11,3 @@ citation: "X. Li, Y. Li, X. Fang, S. Ding, P. Li, Y. Chen, Y. Ma, T. Lyu, L. Li,
 ---
 
 Scholar-listed publication.
-

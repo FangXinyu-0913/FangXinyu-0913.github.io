@@ -11,4 +11,3 @@ citation: "S. Ding, X. Wei, X. Fang, H. Duan, D. Lin, J. Wang, and Y. Zang. Beyo
 ---
 
 Scholar-listed publication.
-

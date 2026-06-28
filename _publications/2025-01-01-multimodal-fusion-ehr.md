@@ -11,4 +11,3 @@ citation: "H. Cui*, X. Fang*, R. Xu, X. Kan, J. C. Ho, and C. Yang. Multimodal F
 ---
 
 Scholar-listed publication.
-
