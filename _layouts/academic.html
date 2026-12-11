@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xinyu Fang, Ph.D. student at Zhejiang University. Research in multimodal model evaluation, post-training, and visual agents.">
+  <title>{% if page.permalink != "/" %}{{ page.title | escape }} · {% endif %}Xinyu Fang</title>
+  <link rel="canonical" href="{{ page.permalink | absolute_url }}">
+  <link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('xinyu-color-theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="site-grid">
+    <aside class="identity" aria-label="Profile">
+      <div class="identity-inner">
+        <img class="portrait" src="{{ '/images/xinyu-fang.jpeg' | relative_url }}" alt="Xinyu Fang" width="500" height="700">
+        <div class="identity-name"><a href="{{ '/' | relative_url }}">Xinyu Fang <span lang="zh-Hans">(方新宇)</span></a></div>
+        <p class="identity-affiliation">Ph.D. Student<br>Zhejiang University</p>
+        <p class="identity-email"><a class="email" href="mailto:fangxinyu09@zju.edu.cn">fangxinyu09 [at] zju.edu.cn</a></p>
+        <nav class="profile-links" aria-label="Profile and site links">
+          <a href="{{ site.author.googlescholar | escape }}" aria-label="Google Scholar" title="Google Scholar"><span class="icon-scholar" aria-hidden="true"></span></a>
+          <a href="https://github.com/FangXinyu-0913" aria-label="GitHub" title="GitHub"><span class="icon-github" aria-hidden="true"></span></a>
+          <a href="{{ '/cv/' | relative_url }}" aria-label="Curriculum vitae" title="CV"><span class="icon-cv" aria-hidden="true"></span></a>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+            <span aria-hidden="true">☾</span>
+          </button>
+        </nav>
+      </div>
+    </aside>
+
+    <main id="main" class="content" tabindex="-1">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/publications/' | relative_url }}">Publications</a>
+      <a href="{{ '/cv/' | relative_url }}">CV</a>
+    </footer>
+  </div>
+  <script>
+    const themeButton = document.getElementById('theme-toggle');
+    const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
+    const themeRoot = document.documentElement;
+
+    function currentTheme() {
+      return themeRoot.dataset.theme || (systemTheme.matches ? 'dark' : 'light');
+    }
+
+    function updateThemeButton() {
+      const dark = currentTheme() === 'dark';
+      themeButton.setAttribute('aria-pressed', dark);
+      themeButton.querySelector('span').textContent = dark ? '☀' : '☾';
+      themeButton.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+    }
+
+    themeButton.hidden = false;
+    updateThemeButton();
+    systemTheme.addEventListener('change', updateThemeButton);
+    themeButton.addEventListener('click', () => {
+      const next = currentTheme() === 'dark' ? 'light' : 'dark';
+      themeRoot.dataset.theme = next;
+      try { localStorage.setItem('xinyu-color-theme', next); } catch {}
+      updateThemeButton();
+    });
+  </script>
+</body>
+</html>
