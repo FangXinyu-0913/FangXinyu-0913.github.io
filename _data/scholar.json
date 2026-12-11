@@ -1,0 +1,248 @@
+{
+  "date": "11 December 2026",
+  "citations": "3361",
+  "h_index": "18",
+  "i10_index": "22",
+  "publications": [
+    {
+      "id": "aqlVkmm33-oC",
+      "title": "Qwen3. 5: Accelerating productivity with native multimodal agents",
+      "authors": "Q Team",
+      "venue": "URL: https://qwen.ai/blog?id=qwen3.5, 51991-52008, 2026",
+      "year": 2026,
+      "citations": 940
+    },
+    {
+      "id": "qjMakFHDy7sC",
+      "title": "VLMEvalKit: An Open-Source Toolkit for Evaluating Large Multi-Modality Models",
+      "authors": "H Duan, X Fang, J Yang, X Zhao, Y Qiao, M Li, A Agarwal, Z Chen, ...",
+      "venue": "ACMMM OpenSource, 2024, 2024",
+      "year": 2024,
+      "citations": 762
+    },
+    {
+      "id": "zYLM7Y9cAGgC",
+      "title": "ProSA: Assessing and understanding the prompt sensitivity of LLMs",
+      "authors": "J Zhuo, S Zhang, X Fang, H Duan, D Lin, K Chen",
+      "venue": "Findings of EMNLP 2024, 2024",
+      "year": 2024,
+      "citations": 374
+    },
+    {
+      "id": "7PzlFSSx8tAC",
+      "title": "Qwen3. 8-Max: A new bar for coding and cowork, August 2026",
+      "authors": "Q Team",
+      "venue": "URL https://qwen. ai/blog, 8-2.4, 0",
+      "year": null,
+      "citations": 327
+    },
+    {
+      "id": "UeHWp8X0CEIC",
+      "title": "Mmbench-video: A long-form multi-shot benchmark for holistic video understanding",
+      "authors": "X Fang, K Mao, H Duan, X Zhao, Y Li, D Lin, K Chen",
+      "venue": "Advances in Neural Information Processing Systems 37, 89098-89124, 2024",
+      "year": 2024,
+      "citations": 259
+    },
+    {
+      "id": "Y0pCki6q_DkC",
+      "title": "Mme-survey: A comprehensive survey on evaluation of multimodal llms",
+      "authors": "C Fu, YF Zhang, S Yin, B Li, X Fang, S Zhao, H Duan, X Sun, Z Liu, ...",
+      "venue": "arXiv preprint arXiv:2411.15296, 2024",
+      "year": 2024,
+      "citations": 122
+    },
+    {
+      "id": "0EnyYjriUFMC",
+      "title": "Large multimodal models evaluation: A survey",
+      "authors": "Z Zhang, J Wang, F Wen, Y Guo, X Zhao, X Fang, S Ding, Z Jia, J Xiao, ...",
+      "venue": "Science China Information Sciences 68 (12), 221301, 2025",
+      "year": 2025,
+      "citations": 89
+    },
+    {
+      "id": "4DMP91E08xMC",
+      "title": "Qwen3. 6-Plus: Towards real world agents",
+      "authors": "Q Team",
+      "venue": "https://qwen.ai/blog?id=qwen3.6, 2026",
+      "year": 2026,
+      "citations": 62
+    },
+    {
+      "id": "2osOgNQ5qMEC",
+      "title": "Prism: A framework for decoupling and assessing the capabilities of vlms",
+      "authors": "Y Qiao, H Duan, X Fang, J Yang, L Chen, S Zhang, J Wang, D Lin, ...",
+      "venue": "Advances in Neural Information Processing Systems 37, 2024",
+      "year": 2024,
+      "citations": 60
+    },
+    {
+      "id": "YOwf2qJgpHMC",
+      "title": "Wildclawbench: A benchmark for real-world, long-horizon agent evaluation",
+      "authors": "S Ding, X Dai, L Xing, S Ding, Z Liu, Y JingYi, P Yang, Z Zhang, X Wei, ...",
+      "venue": "arXiv preprint arXiv:2605.10912, 2026",
+      "year": 2026,
+      "citations": 47
+    },
+    {
+      "id": "Wp0gIr-vW9MC",
+      "title": "Qwen3. 7: The agent frontier",
+      "authors": "Q Team",
+      "venue": "https://qwen.ai/blog?id=qwen3.7, 2026",
+      "year": 2026,
+      "citations": 47
+    },
+    {
+      "id": "9yKSN-GCB0IC",
+      "title": "Multimodal fusion of ehr in structures and semantics: Integrating clinical records and notes with hypergraph and llm",
+      "authors": "H Cui*, X Fang*, R Xu, X Kan, JC Ho, C Yang",
+      "venue": "MedInfo 2025, 2024",
+      "year": 2024,
+      "citations": 37
+    },
+    {
+      "id": "eQOLeE2rZwMC",
+      "title": "Omnialign-v: Towards enhanced alignment of mllms with human preference",
+      "authors": "X Zhao, S Ding, Z Zhang, H Huang, M Cao, W Wang, J Wang, X Fang, ...",
+      "venue": "ACL 2025, 2025",
+      "year": 2025,
+      "citations": 35
+    },
+    {
+      "id": "W7OEmFMy1HYC",
+      "title": "Redundancy Principles for MLLMs Benchmarks",
+      "authors": "Z Zhang, X Zhao, X Fang, C Li, X Liu, X Min, H Duan, K Chen, G Zhai",
+      "venue": "ACL 2025, 2025",
+      "year": 2025,
+      "citations": 32
+    },
+    {
+      "id": "kNdYIx-mwKoC",
+      "title": "Intern-s1-pro: Scientific multimodal foundation model at trillion scale",
+      "authors": "Y Zou, D Zhu, L Zhu, T Zhu, Y Zhou, P Zhou, X Zhou, D Zhou, Z Zhou, ...",
+      "venue": "arXiv preprint arXiv:2603.25040, 2026",
+      "year": 2026,
+      "citations": 26
+    },
+    {
+      "id": "WF5omc3nYNoC",
+      "title": "Creation-mmbench: Assessing context-aware creative intelligence in mllm",
+      "authors": "X Fang, Z Chen, K Lan, L Ma, S Ding, Y Liang, X Zhao, F Wen, Z Zhang, ...",
+      "venue": "IEEE International Conference on Computer Vision (ICCV) 2025, 2025",
+      "year": 2025,
+      "citations": 23
+    },
+    {
+      "id": "roLk4NBRz8UC",
+      "title": "IWR-Bench: Can LVLMs reconstruct interactive webpage from a user interaction video?",
+      "authors": "Y Chen, M Liu, Y Shen, Y Li, T Huang, X Fang, T Zheng, W Huang, ...",
+      "venue": "ICLR 2026; arXiv:2509.24709, 2025",
+      "year": 2025,
+      "citations": 22
+    },
+    {
+      "id": "Se3iqnhoufwC",
+      "title": "Np-engine: Empowering optimization reasoning in large language models with verifiable synthetic np problems",
+      "authors": "X Li, X Fang, S Ding, L Li, H Duan, Q Liu, K Chen",
+      "venue": "Findings of ACL 2026; arXiv preprint arXiv:2510.16476, 2025",
+      "year": 2025,
+      "citations": 18
+    },
+    {
+      "id": "ufrVoPGSRksC",
+      "title": "Opt-bench: Evaluating llm agent on large-scale search spaces optimization problems",
+      "authors": "X Li, J Chen, X Fang, S Ding, H Duan, Q Liu, K Chen",
+      "venue": "Findings of ACL 2026; arXiv preprint arXiv:2506.10764, 2025",
+      "year": 2025,
+      "citations": 18
+    },
+    {
+      "id": "ZeXyd9-uunAC",
+      "title": "BlenderWorld: Benchmarking visual agents for 3D creation from real-world references",
+      "authors": "X Fang, Y Wang, W Yu, R Fang, Z Li, Z Li, T Gu, X Wei, Y Zang, H Li, D Lin, ...",
+      "venue": "arXiv preprint arXiv:2610.23986, 2026",
+      "year": 2026,
+      "citations": 14
+    },
+    {
+      "id": "5nxA0vEk-isC",
+      "title": "ARM-Thinker: Reinforcing Multimodal Generative Reward Models with Agentic Tool Use and Visual Reasoning",
+      "authors": "S Ding, X Fang, Z Liu, Y Zang, Y Cao, X Zhao, H Duan, X Dong, J Liang, ...",
+      "venue": "CVPR 2026; arXiv preprint arXiv:2512.05111, 2025",
+      "year": 2025,
+      "citations": 13
+    },
+    {
+      "id": "hqOjcs7Dif8C",
+      "title": "ATLAS: A high-difficulty, multidisciplinary benchmark for frontier scientific reasoning",
+      "authors": "H Liu, J Liu, S Liu, H Duan, Y Li, M Su, X Liu, G Zhai, X Fang, Q Ma, ...",
+      "venue": "arXiv preprint arXiv:2511.14366, 2025",
+      "year": 2025,
+      "citations": 12
+    },
+    {
+      "id": "d1gkVwhDpl0C",
+      "title": "Open visual knowledge extraction via relation-oriented multimodality model prompting",
+      "authors": "H Cui*, X Fang*, Z Zhang, R Xu, X Kan, X Liu, Y Yu, M Li, Y Song, C Yang",
+      "venue": "Advances in neural information processing systems 36, 23499-23519, 2023",
+      "year": 2023,
+      "citations": 9
+    },
+    {
+      "id": "_kc_bZDykSQC",
+      "title": "Beyond Mode Collapse: Distribution Matching for Diverse Reasoning",
+      "authors": "X Li, Y Li, X Fang, S Ding, P Li, Y Chen, Y Ma, T Lyu, L Li, D Lin, Q Guo, ...",
+      "venue": "ICML 2026; arXiv preprint arXiv:2605.19461, 2026",
+      "year": 2026,
+      "citations": 6
+    },
+    {
+      "id": "3fE2CSJIrl8C",
+      "title": "Visual-ERM: Reward Modeling for Visual Equivalence",
+      "authors": "Z Liu, S Ding, X Fang, X Dai, P Yang, J Liang, J Wang, K Chen, D Lin, ...",
+      "venue": "NeurIPS 2026; arXiv preprint arXiv:2603.13224, 2026",
+      "year": 2026,
+      "citations": 5
+    },
+    {
+      "id": "M3ejUd6NZC8C",
+      "title": "Beyond the Current Observation: Evaluating Multimodal Large Language Models in Controllable Non-Markov Games",
+      "authors": "S Ding, X Wei, X Fang, H Duan, D Lin, J Wang, Y Zang",
+      "venue": "EMNLP 2026; arXiv preprint arXiv:2606.19338, 2026",
+      "year": 2026,
+      "citations": 2
+    },
+    {
+      "id": "IWHjjKOFINEC",
+      "title": "Co-Design Bench: Multimodal Collaborative Coding Evaluation for Agentic Models",
+      "authors": "X Wei, S Ding, X Fang, T Gu, Y Wang, Z Li, Z Liu, Y Zang, W Yu, C Lu, ...",
+      "venue": "arXiv preprint arXiv:2610.35138, 2026",
+      "year": 2026,
+      "citations": 0
+    },
+    {
+      "id": "qUcmZB5y_30C",
+      "title": "Transferable adversarial attack via energy-based model",
+      "authors": "X Fang, Z Liang, X Yang, Y Diao, X Zhong",
+      "venue": "Pattern Recognition Letters, 2026",
+      "year": 2026,
+      "citations": 0
+    },
+    {
+      "id": "9ZlFYXVOiuMC",
+      "title": "AI for Productivity in the Age of Agentic AI",
+      "authors": "Z Xi, E Zhou, X Fang, Z Sun, B Huang, J Sun, B Deng, Z Zhang, W Chen, ...",
+      "venue": "Preprints, 2026",
+      "year": 2026,
+      "citations": 0
+    },
+    {
+      "id": "ULOm3_A8WrAC",
+      "title": "Forge: Quality-Aware Reinforcement Learning for NP-Hard Optimization in LLMs",
+      "authors": "X Li, X Fang, S Ding, Y Li, L Li, H Duan, Q Liu, K Chen",
+      "venue": "Findings of the Association for Computational Linguistics: ACL 2026, 28351-28368, 2026",
+      "year": 2026,
+      "citations": 0
+    }
+  ]
+}
