@@ -1,21 +1,21 @@
 ---
-layout: archive
+layout: academic
 title: "CV"
 permalink: /cv/
-author_profile: true
+author_profile: false
 redirect_from:
   - /resume
 ---
 
-[Download full CV as PDF](/files/Fang_Xinyu_CV.pdf)
+# Curriculum vitae
 
-Research Interests
-======
+[Download full CV as PDF]({{ '/files/Fang_Xinyu_CV.pdf' | relative_url }})
+
+## Research Interests
 
 Multimodal large language model evaluation, post-training, and understanding.
 
-Education
-======
+## Education
 
 **Zhejiang University**, College of Computer Science and Technology  
 Ph.D. in Computer Science and Technology, Sep. 2024 - Present  
@@ -26,15 +26,11 @@ B.Eng. in Software Engineering, Sep. 2020 - Jul. 2024
 GPA: 4.77/5.00, ranking: top 6% (13/200)  
 Honors: National Scholarship; Outstanding Graduate of Shanghai; Outstanding Thesis of Tongji University; Excellent Student Leader
 
-Selected Publications
-======
+## Publications
 
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+[View the complete Google Scholar publication list]({{ '/publications/' | relative_url }}).
 
-Work Experience
-======
+## Work Experience
 
 **Qwen Team, Tongyi Lab, Alibaba Group**, Hangzhou  
 Research Intern, MLLM Post-training and Evaluation, Feb. 2026 - Present

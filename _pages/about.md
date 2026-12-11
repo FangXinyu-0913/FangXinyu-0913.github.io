@@ -1,76 +1,95 @@
 ---
+layout: academic
 permalink: /
-title: "About"
-author_profile: true
+title: Home
+author_profile: false
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am **Fang Xinyu** (方新宇), a Ph.D. student in Computer Science and Technology at **Zhejiang University**, advised by Prof. Dahua Lin and Prof. Guofeng Zhang. My research focuses on **multimodal large language models (MLLMs)**, especially evaluation, post-training, and model understanding.
+<section aria-labelledby="about">
+  <h1 id="about">About Me</h1>
+  <p>I am a Ph.D. student in Computer Science and Technology at <a href="https://www.zju.edu.cn/english/">Zhejiang University</a>, advised by Prof. Dahua Lin and Prof. Guofeng Zhang. I received my B.Eng. in Software Engineering from <a href="https://en.tongji.edu.cn/">Tongji University</a>. My research interests include multimodal model evaluation, post-training, and visual agents.</p>
+  <p>I am currently a research intern on the Qwen team. My work spans visual benchmarks, long-form video understanding, and agentic reward modeling.</p>
+  <p><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a> ({{ site.data.scholar.date }}): {{ site.data.scholar.citations }} citations, h-index {{ site.data.scholar.h_index }}, i10-index {{ site.data.scholar.i10_index }}.</p>
+</section>
 
-Before joining Zhejiang University, I received my B.Eng. in Software Engineering from **Tongji University**. I have worked with the OpenCompass team at Shanghai AI Laboratory on multimodal model evaluation, and I am currently a research intern with the Qwen Team at Tongyi Lab, Alibaba Group.
+<section aria-labelledby="experience">
+  <h2 id="experience">Experiences</h2>
+  <ul class="experience-list">
+    <li>Research Intern. <a href="https://qwen.ai/">Qwen Team, Tongyi Lab, Alibaba Group</a>. Feb. 2026 – Present. Research on multimodal post-training and evaluation.</li>
+    <li>Research Intern. <a href="https://opencompass.org.cn/">OpenCompass Team, Shanghai AI Laboratory</a>. Dec. 2023 – Jan. 2026. Research on multimodal model evaluation and benchmark design.</li>
+    <li>Algorithm Engineer Intern. <a href="https://music.163.com/">NetEase Cloud Music</a>. Aug. 2023 – Dec. 2023. Worked on multimodal classification and conversational modeling.</li>
+  </ul>
+</section>
 
-My work builds benchmarks, tools, and analysis pipelines for understanding what multimodal models can and cannot do. I am especially interested in long-form video understanding, context-aware multimodal creativity, agentic reward modeling, and robust evaluation for post-trained vision-language models.
+<section aria-labelledby="news">
+  <h2 id="news">News</h2>
+  <div class="news-box" tabindex="0" aria-label="Recent news">
+    <ul>
+      <li><time datetime="2026-10">[Oct. 2026]</time> <a href="https://arxiv.org/abs/2610.23986">BlenderWorld</a> is available on arXiv.</li>
+      <li><time datetime="2026">[2026]</time> <a href="https://aclanthology.org/2026.emnlp-main.1587/">Beyond the Current Observation</a> appeared at EMNLP 2026.</li>
+      <li><time datetime="2026">[2026]</time> <a href="https://github.com/InternLM/Visual-ERM">Visual-ERM</a> was accepted to NeurIPS 2026.</li>
+      <li><time datetime="2026">[2026]</time> <a href="https://github.com/InternLM/ARM-Thinker">ARM-Thinker</a> was accepted to CVPR 2026.</li>
+      <li><time datetime="2025">[2025]</time> Creation-MMBench appeared at ICCV 2025.</li>
+      <li><time datetime="2024">[2024]</time> MMBench-Video appeared at NeurIPS Datasets and Benchmarks 2024.</li>
+      <li><time datetime="2024">[2024]</time> VLMEvalKit was accepted to the ACM MM Open Source Software Competition Track.</li>
+    </ul>
+  </div>
+</section>
 
-<div class="profile-links">
-  <a href="https://scholar.google.com/citations?user=QZk6nZ8AAAAJ&hl=en&oi=ao">Google Scholar</a>
-  <a href="/publications/">Publications</a>
-  <a href="/files/Fang_Xinyu_CV.pdf">CV PDF</a>
-  <a href="mailto:fangxinyu09@zju.edu.cn">Email</a>
-</div>
+<section aria-labelledby="selected">
+  <h2 id="selected">Selected Publications</h2>
+  <p>(Full list of publications can be found on <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a> and on the <a href="{{ '/publications/' | relative_url }}">Publications page</a>.)</p>
 
-News
-======
+  <article class="featured-paper">
+    <div class="paper-figure">
+      <img src="{{ '/images/academic-blenderworld.webp' | relative_url }}" alt="BlenderWorld benchmark overview" width="640" height="360" loading="lazy">
+      <span class="venue-label">arXiv’26</span>
+    </div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2610.23986">BlenderWorld: Benchmarking Visual Agents for 3D Creation from Real-World References</a></h3>
+      <p><strong class="author-self">Xinyu Fang</strong>, Yuchi Wang, Weihao Yu, Rongyao Fang, Zhaohai Li, Zhixun Li, Tiancheng Gu, Xilin Wei, Yuhang Zang, Hongsheng Li, Dahua Lin, Guofeng Zhang, Shuai Bai, Zhibo Yang, Dayiheng Liu</p>
+      <p class="paper-venue">arXiv preprint, 2026.</p>
+      <ul class="paper-links" aria-label="BlenderWorld links">
+        <li><a href="https://arxiv.org/pdf/2610.23986">PDF</a></li>
+        <li><a href="https://github.com/QwenLM/BlenderWorld">Code</a></li>
+        <li><a href="https://blenderworld.github.io/">Project</a></li>
+      </ul>
+    </div>
+  </article>
 
-<div class="news-list">
-  <div class="news-item"><span>2026</span><p><strong>ARM-Thinker</strong> was accepted to CVPR 2026.</p></div>
-  <div class="news-item"><span>Feb. 2026</span><p>Started a research internship with the <strong>Qwen Team, Tongyi Lab, Alibaba Group</strong>, working on MLLM post-training and evaluation.</p></div>
-  <div class="news-item"><span>2025</span><p><strong>Creation-MMBench</strong> was accepted to ICCV 2025.</p></div>
-  <div class="news-item"><span>2024</span><p><strong>MMBench-Video</strong> was accepted to NeurIPS Datasets and Benchmarks 2024.</p></div>
-  <div class="news-item"><span>2024</span><p><strong>VLMEvalKit</strong> was accepted to the ACM MM 2024 Open Source Software Competition Track.</p></div>
-</div>
+  <article class="featured-paper">
+    <div class="paper-figure">
+      <img src="{{ '/images/academic-creation-mmbench.webp' | relative_url }}" alt="Overview of the Creation-MMBench benchmark" width="640" height="360" loading="lazy">
+      <span class="venue-label">ICCV’25</span>
+    </div>
+    <div>
+      <h3><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Fang_Creation-MMBench_Assessing_Context-Aware_Creative_Intelligence_in_MLLMs_ICCV_2025_paper.html">Creation-MMBench: Assessing Context-Aware Creative Intelligence in MLLMs</a></h3>
+      <p><strong class="author-self">Xinyu Fang</strong>, Zhijian Chen, Kai Lan, Lixin Ma, Shengyuan Ding, Yingji Liang, Xiangyu Zhao, Farong Wen, Zicheng Zhang, Guofeng Zhang, Haodong Duan, Kai Chen, Dahua Lin</p>
+      <p class="paper-venue">IEEE/CVF International Conference on Computer Vision (ICCV), 2025.</p>
+      <ul class="paper-links" aria-label="Creation-MMBench links">
+        <li><a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Fang_Creation-MMBench_Assessing_Context-Aware_Creative_Intelligence_in_MLLMs_ICCV_2025_paper.pdf">PDF</a></li>
+        <li><a href="https://github.com/open-compass/Creation-MMBench">Code</a></li>
+      </ul>
+    </div>
+  </article>
 
-Selected Publications
-======
-
-<div class="publication-highlight">
-  <h3><a href="/publication/arm-thinker">ARM-Thinker: Reinforcing Multimodal GRM with Agentic Tool Use and Visual Reasoning</a></h3>
-  <p><strong>CVPR 2026.</strong> Second author. An agentic multimodal reward model that uses external tools to verify visual and document evidence, improving judgment accuracy and interpretability in complex multimodal evaluation.</p>
-  <p><a href="https://github.com/InternLM/ARM-Thinker">Project</a></p>
-</div>
-
-<div class="publication-highlight">
-  <h3><a href="/publication/creation-mmbench">Creation-MMBench: Assessing Context-Aware Creative Intelligence in MLLM</a></h3>
-  <p><strong>ICCV 2025.</strong> First author. A benchmark for context-aware multimodal creativity with 765 curated cases, task taxonomy design, annotation protocols, evaluation criteria, and failure analysis.</p>
-  <p><a href="https://github.com/open-compass/Creation-MMBench">Project</a></p>
-</div>
-
-<div class="publication-highlight">
-  <h3><a href="/publication/mmbench-video">MMBench-Video: A Long-Form Multi-Shot Benchmark for Holistic Video Understanding</a></h3>
-  <p><strong>NeurIPS Datasets and Benchmarks 2024.</strong> First author. A long-form, multi-shot video benchmark for holistic video understanding, with web-sourced videos and fine-grained temporal reasoning tasks.</p>
-  <p><a href="https://arxiv.org/pdf/2406.14515">Paper</a></p>
-</div>
-
-<div class="publication-highlight">
-  <h3><a href="/publication/vlmevalkit">VLMEvalKit: An Open-Source Toolkit for Evaluating Large Multi-Modality Models</a></h3>
-  <p><strong>ACM MM 2024 Open Source Software Competition Track.</strong> Second author and main contributor. An open-source evaluation toolkit supporting broad model and benchmark coverage for multimodal large language models.</p>
-  <p><a href="https://github.com/open-compass/VLMEvalKit">Project</a></p>
-</div>
-
-Experience
-======
-
-<div class="timeline-list">
-  <div><strong>Research Intern, Qwen Team, Tongyi Lab, Alibaba Group</strong><br />Feb. 2026 - Present, Hangzhou<br />MLLM post-training and evaluation, multimodal benchmark integration, and modality-bias analysis for VLM post-training.</div>
-  <div><strong>Research Intern, OpenCompass Team, Shanghai AI Laboratory</strong><br />Dec. 2023 - Jan. 2026, Shanghai<br />Maintained and extended VLMEvalKit, and led benchmark development for MMBench-Video and Creation-MMBench.</div>
-  <div><strong>Algorithm Engineer Intern, NetEase Cloud Music</strong><br />Aug. 2023 - Dec. 2023, Hangzhou<br />Worked on multimodal tag classification and response-quality analysis for chatbot systems.</div>
-</div>
-
-Education
-======
-
-<div class="timeline-list">
-  <div><strong>Zhejiang University</strong><br />Ph.D. in Computer Science and Technology, Sep. 2024 - Present</div>
-  <div><strong>Tongji University</strong><br />B.Eng. in Software Engineering, Sep. 2020 - Jul. 2024<br />GPA: 4.77/5.00, top 6%. Honors include National Scholarship, Outstanding Graduate of Shanghai, Outstanding Thesis of Tongji University, and Excellent Student Leader.</div>
-</div>
+  <article class="featured-paper">
+    <div class="paper-figure">
+      <img src="{{ '/images/academic-mmbench-video.webp' | relative_url }}" alt="MMBench-Video ability taxonomy" width="640" height="360" loading="lazy">
+      <span class="venue-label">NeurIPS’24</span>
+    </div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2406.14515">MMBench-Video: A Long-Form Multi-Shot Benchmark for Holistic Video Understanding</a></h3>
+      <p><strong class="author-self">Xinyu Fang</strong>, Kangrui Mao, Haodong Duan, Xiangyu Zhao, Yining Li, Dahua Lin, Kai Chen</p>
+      <p class="paper-venue">NeurIPS Datasets and Benchmarks Track, 2024.</p>
+      <ul class="paper-links" aria-label="MMBench-Video links">
+        <li><a href="https://arxiv.org/pdf/2406.14515">PDF</a></li>
+        <li><a href="https://mmbench-video.github.io/">Project</a></li>
+        <li><a href="https://huggingface.co/datasets/opencompass/MMBench-Video">Dataset</a></li>
+      </ul>
+    </div>
+  </article>
+</section>

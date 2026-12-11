@@ -1,30 +1,64 @@
 ---
-layout: archive
-title: "Publications"
+layout: academic
+title: Publications
 permalink: /publications/
-author_profile: true
+author_profile: false
 ---
 
-{% include base_path %}
+<h1>Publications</h1>
+<p class="catalog-summary">{{ site.data.scholar.publications.size }} records from <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a> · {{ site.data.scholar.date }}</p>
 
-You can also find my publication record on <a href="{{ site.author.googlescholar }}">Google Scholar</a>.
+<div class="catalog-tools" id="catalog-tools" hidden>
+  <label>
+    <span>Search publications</span>
+    <input id="paper-query" type="search" placeholder="Title, author, or venue">
+  </label>
+  <label>
+    <span>Year</span>
+    <select id="paper-year">
+      <option value="">All years</option>
+      {% assign years = site.data.scholar.publications | map: "year" | compact | uniq | sort | reverse %}
+      {% for year in years %}<option value="{{ year }}">{{ year }}</option>{% endfor %}
+      <option value="unknown">Year not listed</option>
+    </select>
+  </label>
+</div>
+<p id="paper-count" class="result-count" aria-live="polite" hidden></p>
 
-{% if site.publication_category %}
-  {% for category in site.publication_category %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
+<ol id="paper-list" class="paper-list" aria-label="Publications in Google Scholar order">
+  {% for paper in site.data.scholar.publications %}
+  <li data-year="{{ paper.year | default: 'unknown' }}">
+    <h2><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=QZk6nZ8AAAAJ&amp;citation_for_view=QZk6nZ8AAAAJ:{{ paper.id }}">{{ paper.title | escape }}</a></h2>
+    <p class="authors">{{ paper.authors | escape | replace: 'X Fang', '<strong>X Fang</strong>' }}</p>
+    {% if paper.venue and paper.venue != "" %}<p>{{ paper.venue | escape }}</p>{% endif %}
+    <p class="paper-meta">{% if paper.year %}{{ paper.year }} · {% endif %}{{ paper.citations }} {% if paper.citations == 1 %}citation{% else %}citations{% endif %}</p>
+  </li>
   {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+</ol>
+
+<script>
+  const controls = document.querySelector('#catalog-tools');
+  const query = document.querySelector('#paper-query');
+  const year = document.querySelector('#paper-year');
+  const count = document.querySelector('#paper-count');
+  const papers = Array.from(document.querySelectorAll('#paper-list li'));
+
+  function filterPapers() {
+    const terms = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let found = 0;
+    for (const paper of papers) {
+      const matchesYear = !year.value || paper.dataset.year === year.value;
+      const text = paper.textContent.toLowerCase();
+      paper.hidden = !matchesYear || !terms.every(term => text.includes(term));
+      if (!paper.hidden) found += 1;
+    }
+    count.textContent = found === 0 ? 'No matching publications.' : found + ' of ' + papers.length + ' records';
+  }
+
+  controls.hidden = false;
+  count.hidden = false;
+  query.addEventListener('input', filterPapers);
+  year.addEventListener('change', filterPapers);
+  window.addEventListener('pageshow', filterPapers);
+  filterPapers();
+</script>
