@@ -9,7 +9,7 @@ redirect_from:
 
 # Curriculum vitae
 
-[Download full CV as PDF]({{ '/files/Fang_Xinyu_CV.pdf' | relative_url }})
+[Download full CV as PDF]({{ '/files/Fang_Xinyu_CV.pdf' | relative_url }}?v=d3acc02fd901)
 
 ## Research Interests
 
