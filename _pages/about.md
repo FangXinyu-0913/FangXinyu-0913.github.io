@@ -45,6 +45,23 @@ redirect_from:
 
   <article class="featured-paper">
     <div class="paper-figure">
+      <img src="{{ '/images/academic-blenderworld.webp' | relative_url }}" alt="BlenderWorld benchmark overview" width="640" height="360" loading="lazy">
+      <span class="venue-label">arXiv’26</span>
+    </div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2610.23986">BlenderWorld: Benchmarking Visual Agents for 3D Creation from Real-World References</a></h3>
+      <p><strong class="author-self">Xinyu Fang</strong>, Yuchi Wang, Weihao Yu, Rongyao Fang, Zhaohai Li, Zhixun Li, Tiancheng Gu, Xilin Wei, Yuhang Zang, Hongsheng Li, Dahua Lin, Guofeng Zhang, Shuai Bai, Zhibo Yang, Dayiheng Liu</p>
+      <p class="paper-venue">arXiv preprint, 2026.</p>
+      <ul class="paper-links" aria-label="BlenderWorld links">
+        <li><a href="https://arxiv.org/pdf/2610.23986">PDF</a></li>
+        <li><a href="https://github.com/QwenLM/BlenderWorld">Code</a></li>
+        <li><a href="https://blenderworld.github.io/">Project</a></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="featured-paper">
+    <div class="paper-figure">
       <img src="{{ '/images/academic-previsworld.webp' | relative_url }}" alt="PrevisWorld overview figure" width="640" height="360" loading="lazy">
       <span class="venue-label">arXiv’26</span>
     </div>
@@ -79,48 +96,16 @@ redirect_from:
 
   <article class="featured-paper">
     <div class="paper-figure">
-      <img src="{{ '/images/academic-vlmevalkit.webp' | relative_url }}" alt="VLMEvalKit overview figure" width="640" height="360" loading="lazy">
-      <span class="venue-label">ACM MM’24</span>
+      <img src="{{ '/images/academic-visual-erm.webp' | relative_url }}" alt="Visual-ERM reward modeling overview" width="640" height="360" loading="lazy">
+      <span class="venue-label">NeurIPS’26</span>
     </div>
     <div>
-      <h3><a href="https://arxiv.org/abs/2407.11691">VLMEvalKit: An Open-Source Toolkit for Evaluating Large Multi-Modality Models</a></h3>
-      <p>Haodong Duan, <strong class="author-self">Xinyu Fang</strong>, Junming Yang, Xiangyu Zhao, Yuxuan Qiao, Mo Li, Amit Agarwal, Zhe Chen, et al.</p>
-      <p class="paper-venue">ACM Multimedia Open Source Software Competition Track, 2024.</p>
-      <ul class="paper-links" aria-label="VLMEvalKit links">
-        <li><a href="https://arxiv.org/pdf/2407.11691">PDF</a></li>
-        <li><a href="https://github.com/open-compass/VLMEvalKit">Code</a></li>
-      </ul>
-    </div>
-  </article>
-
-  <article class="featured-paper">
-    <div class="paper-figure">
-      <img src="{{ '/images/academic-prism.webp' | relative_url }}" alt="Prism overview figure" width="640" height="360" loading="lazy">
-      <span class="venue-label">NeurIPS’24</span>
-    </div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2406.14544">Prism: A Framework for Decoupling and Assessing the Capabilities of VLMs</a></h3>
-      <p>Yuxuan Qiao, Haodong Duan, <strong class="author-self">Xinyu Fang</strong>, Junming Yang, Lin Chen, Songyang Zhang, Jiaqi Wang, Dahua Lin, Kai Chen</p>
-      <p class="paper-venue">NeurIPS, 2024.</p>
-      <ul class="paper-links" aria-label="Prism links">
-        <li><a href="https://arxiv.org/pdf/2406.14544">PDF</a></li>
-        <li><a href="https://github.com/SparksJoe/Prism">Code</a></li>
-      </ul>
-    </div>
-  </article>
-
-  <article class="featured-paper">
-    <div class="paper-figure">
-      <img src="{{ '/images/academic-omnialign-v.webp' | relative_url }}" alt="OmniAlign-V overview figure" width="640" height="360" loading="lazy">
-      <span class="venue-label">ACL’25</span>
-    </div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2502.18411">OmniAlign-V: Towards Enhanced Alignment of MLLMs with Human Preference</a></h3>
-      <p>Xiangyu Zhao, Shengyuan Ding, Zicheng Zhang, Haian Huang, Maosong Cao, Weiyun Wang, Jiaqi Wang, <strong class="author-self">Xinyu Fang</strong>, Wenhai Wang, Guangtao Zhai, Haodong Duan, Hua Yang, Kai Chen</p>
-      <p class="paper-venue">Annual Meeting of the Association for Computational Linguistics (ACL), 2025.</p>
-      <ul class="paper-links" aria-label="OmniAlign-V links">
-        <li><a href="https://arxiv.org/pdf/2502.18411">PDF</a></li>
-        <li><a href="https://github.com/PhoenixZ810/OmniAlign-V">Code</a></li>
+      <h3><a href="https://arxiv.org/abs/2603.13224">Visual-ERM: Reward Modeling for Visual Equivalence</a></h3>
+      <p>Ziyu Liu, Shengyuan Ding, <strong class="author-self">Xinyu Fang</strong>, Xuanlang Dai, Penghui Yang, Jianze Liang, Jiaqi Wang, Kai Chen, Dahua Lin, Yuhang Zang</p>
+      <p class="paper-venue">NeurIPS, 2026.</p>
+      <ul class="paper-links" aria-label="Visual-ERM links">
+        <li><a href="https://arxiv.org/pdf/2603.13224">PDF</a></li>
+        <li><a href="https://github.com/InternLM/Visual-ERM">Code</a></li>
       </ul>
     </div>
   </article>
@@ -137,23 +122,6 @@ redirect_from:
       <ul class="paper-links" aria-label="ARM-Thinker links">
         <li><a href="https://arxiv.org/pdf/2512.05111">PDF</a></li>
         <li><a href="https://github.com/InternLM/ARM-Thinker">Code</a></li>
-      </ul>
-    </div>
-  </article>
-
-  <article class="featured-paper">
-    <div class="paper-figure">
-      <img src="{{ '/images/academic-blenderworld.webp' | relative_url }}" alt="BlenderWorld benchmark overview" width="640" height="360" loading="lazy">
-      <span class="venue-label">arXiv’26</span>
-    </div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2610.23986">BlenderWorld: Benchmarking Visual Agents for 3D Creation from Real-World References</a></h3>
-      <p><strong class="author-self">Xinyu Fang</strong>, Yuchi Wang, Weihao Yu, Rongyao Fang, Zhaohai Li, Zhixun Li, Tiancheng Gu, Xilin Wei, Yuhang Zang, Hongsheng Li, Dahua Lin, Guofeng Zhang, Shuai Bai, Zhibo Yang, Dayiheng Liu</p>
-      <p class="paper-venue">arXiv preprint, 2026.</p>
-      <ul class="paper-links" aria-label="BlenderWorld links">
-        <li><a href="https://arxiv.org/pdf/2610.23986">PDF</a></li>
-        <li><a href="https://github.com/QwenLM/BlenderWorld">Code</a></li>
-        <li><a href="https://blenderworld.github.io/">Project</a></li>
       </ul>
     </div>
   </article>
@@ -187,6 +155,22 @@ redirect_from:
         <li><a href="https://arxiv.org/pdf/2406.14515">PDF</a></li>
         <li><a href="https://mmbench-video.github.io/">Project</a></li>
         <li><a href="https://huggingface.co/datasets/opencompass/MMBench-Video">Dataset</a></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="featured-paper">
+    <div class="paper-figure">
+      <img src="{{ '/images/academic-vlmevalkit.webp' | relative_url }}" alt="VLMEvalKit overview figure" width="640" height="360" loading="lazy">
+      <span class="venue-label">ACM MM’24</span>
+    </div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2407.11691">VLMEvalKit: An Open-Source Toolkit for Evaluating Large Multi-Modality Models</a></h3>
+      <p>Haodong Duan, <strong class="author-self">Xinyu Fang</strong>, Junming Yang, Xiangyu Zhao, Yuxuan Qiao, Mo Li, Amit Agarwal, Zhe Chen, et al.</p>
+      <p class="paper-venue">ACM Multimedia Open Source Software Competition Track, 2024.</p>
+      <ul class="paper-links" aria-label="VLMEvalKit links">
+        <li><a href="https://arxiv.org/pdf/2407.11691">PDF</a></li>
+        <li><a href="https://github.com/open-compass/VLMEvalKit">Code</a></li>
       </ul>
     </div>
   </article>
